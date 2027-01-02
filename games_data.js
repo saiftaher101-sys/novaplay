@@ -1,17 +1,17 @@
 const gamesList = [
     {
-        "title": "لعبة 2048 - 2048 Cupcakes",
+        "title": "2048 Cupcakes",
         "en": "2048 Cupcakes",
-        "ar": "لعبة 2048",
-        "category": "ذكاء وألغاز",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/2048-cupcakes.png",
         "url": "2048-cupcakes.html"
     },
     {
-        "title": "لعبة 2048 - 2048",
+        "title": "2048",
         "en": "2048",
-        "ar": "لعبة 2048",
-        "category": "ذكاء وألغاز",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/2048.jpg",
         "url": "2048.html"
     },
@@ -72,10 +72,10 @@ const gamesList = [
         "url": "bad-time-simulator.html"
     },
     {
-        "title": "كرة سلة - Basket Random",
+        "title": "Basket Random",
         "en": "Basket Random",
-        "ar": "كرة سلة",
-        "category": "رياضة",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/basket-random.png",
         "url": "basket-random.html"
     },
@@ -112,10 +112,10 @@ const gamesList = [
         "url": "bit-planes.htm"
     },
     {
-        "title": "سباق - Blumgi Racers",
+        "title": "Blumgi Racers",
         "en": "Blumgi Racers",
-        "ar": "سباق",
-        "category": "سباقات",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/blumgi-racers.png",
         "url": "blumgi-racers.html"
     },
@@ -144,10 +144,10 @@ const gamesList = [
         "url": "boxing-random.htm"
     },
     {
-        "title": "كاندي كراش - Candy Crush",
+        "title": "Candy Crush",
         "en": "Candy Crush",
-        "ar": "كاندي كراش",
-        "category": "ذكاء وألغاز",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/candy-crush.png",
         "url": "candy-crush.html"
     },
@@ -179,7 +179,7 @@ const gamesList = [
         "title": "Coreball",
         "en": "Coreball",
         "ar": "",
-        "category": "رياضة",
+        "category": "أركيد",
         "image": "covers/coreball.png",
         "url": "coreball.html"
     },
@@ -192,9 +192,9 @@ const gamesList = [
         "url": "crossy-road.htm"
     },
     {
-        "title": "دودل جامب - Doodle Jump",
+        "title": "Doodle Jump",
         "en": "Doodle Jump",
-        "ar": "دودل جامب",
+        "ar": "",
         "category": "أركيد",
         "image": "covers/doodle_jump.jpg",
         "url": "doodle-jump.html"
@@ -211,7 +211,7 @@ const gamesList = [
         "title": "Drive Mad",
         "en": "Drive Mad",
         "ar": "",
-        "category": "سباقات",
+        "category": "أركيد",
         "image": "covers/drive-mad.png",
         "url": "drive-mad.htm"
     },
@@ -240,9 +240,9 @@ const gamesList = [
         "url": "fireblob.html"
     },
     {
-        "title": "فلابي بيرد - Flappy Bird",
+        "title": "Flappy Bird",
         "en": "Flappy Bird",
-        "ar": "فلابي بيرد",
+        "ar": "",
         "category": "أركيد",
         "image": "covers/flappy-bird.jpg",
         "url": "flappy-bird.html"
@@ -251,7 +251,7 @@ const gamesList = [
         "title": "Football Legends",
         "en": "Football Legends",
         "ar": "",
-        "category": "رياضة",
+        "category": "أركيد",
         "image": "covers/football-legends.png",
         "url": "football-legends.html"
     },
@@ -267,7 +267,7 @@ const gamesList = [
         "title": "Google Baseball",
         "en": "Google Baseball",
         "ar": "",
-        "category": "رياضة",
+        "category": "أركيد",
         "image": "covers/google-baseball.png",
         "url": "google-baseball.html"
     },
@@ -312,18 +312,18 @@ const gamesList = [
         "url": "jumping-shell.html"
     },
     {
-        "title": "سباق - Merge Round Racers",
+        "title": "Merge Round Racers",
         "en": "Merge Round Racers",
-        "ar": "سباق",
-        "category": "سباقات",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/merge-round-racers.png",
         "url": "merge-round-racers.html"
     },
     {
-        "title": "كاسحة الألغام - Minesweeper",
+        "title": "Minesweeper",
         "en": "Minesweeper",
-        "ar": "كاسحة الألغام",
-        "category": "ذكاء وألغاز",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/minesweeper.png",
         "url": "minesweeper.html"
     },
@@ -336,10 +336,10 @@ const gamesList = [
         "url": "monster-tracks.html"
     },
     {
-        "title": "سباق الدراجات - Moto X3M Pool Party",
+        "title": "Moto X3M Pool Party",
         "en": "Moto X3M Pool Party",
-        "ar": "سباق الدراجات",
-        "category": "سباقات",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/moto-x3m-pool-party.png",
         "url": "moto-x3m-pool-party.html"
     },
@@ -360,10 +360,10 @@ const gamesList = [
         "url": "opposite-day.html"
     },
     {
-        "title": "اوفو - Ovo 2",
+        "title": "Ovo 2",
         "en": "Ovo 2",
-        "ar": "اوفو",
-        "category": "أكشن ومغامرات",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/ovo-2.png",
         "url": "ovo-2.html"
     },
@@ -384,10 +384,10 @@ const gamesList = [
         "url": "paper-io-2.htm"
     },
     {
-        "title": "جري - Pixel Speedrun",
+        "title": "Pixel Speedrun",
         "en": "Pixel Speedrun",
-        "ar": "جري",
-        "category": "سباقات",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/pixel-speedrun.png",
         "url": "pixel-speedrun.html"
     },
@@ -416,10 +416,10 @@ const gamesList = [
         "url": "sand-game.html"
     },
     {
-        "title": "كرة قدم - Soccer Random",
+        "title": "Soccer Random",
         "en": "Soccer Random",
-        "ar": "كرة قدم",
-        "category": "رياضة",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/soccer-random.png",
         "url": "soccer-random.htm"
     },
@@ -464,10 +464,10 @@ const gamesList = [
         "url": "stick-archers-battle.html"
     },
     {
-        "title": "رجل العصا - Stickman Hook",
+        "title": "Stickman Hook",
         "en": "Stickman Hook",
-        "ar": "رجل العصا",
-        "category": "أكشن ومغامرات",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/stickman-hook.png",
         "url": "stickman-hook.html"
     },
@@ -475,7 +475,7 @@ const gamesList = [
         "title": "Table Tennis World Tour",
         "en": "Table Tennis World Tour",
         "ar": "",
-        "category": "رياضة",
+        "category": "أركيد",
         "image": "covers/table-tennis-world-tour.png",
         "url": "table-tennis-world-tour.html"
     },
@@ -547,7 +547,7 @@ const gamesList = [
         "title": "Wheelie Bike",
         "en": "Wheelie Bike",
         "ar": "",
-        "category": "سباقات",
+        "category": "أركيد",
         "image": "covers/wheelie-bike.png",
         "url": "wheelie-bike.html"
     },
@@ -555,15 +555,15 @@ const gamesList = [
         "title": "Wordle Unlimited",
         "en": "Wordle Unlimited",
         "ar": "",
-        "category": "ذكاء وألغاز",
+        "category": "أركيد",
         "image": "covers/wordle-unlimited.png",
         "url": "wordle-unlimited.html"
     },
     {
-        "title": "زومبي - Zombie Rush",
+        "title": "Zombie Rush",
         "en": "Zombie Rush",
-        "ar": "زومبي",
-        "category": "أكشن ومغامرات",
+        "ar": "",
+        "category": "أركيد",
         "image": "covers/zombie-rush.png",
         "url": "zombie-rush.html"
     },
