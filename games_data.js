@@ -4,7 +4,7 @@ const gamesList = [
         "en": "2048 Cupcakes",
         "ar": "لعبة 2048",
         "category": "ذكاء وألغاز",
-        "image": "covers/2048-cupcakes.jpg",
+        "image": "covers/2048-cupcakes.png",
         "url": "2048-cupcakes.html"
     },
     {
@@ -20,7 +20,7 @@ const gamesList = [
         "en": "9007199254740992",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/9007199254740992.jpg",
+        "image": "covers/9007199254740992.png",
         "url": "9007199254740992.html"
     },
     {
@@ -28,7 +28,7 @@ const gamesList = [
         "en": "Beta 1.3",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/Beta_1.3.jpg",
+        "image": "covers/Beta_1.3.png",
         "url": "Beta_1.3.html"
     },
     {
@@ -36,7 +36,7 @@ const gamesList = [
         "en": "Indev",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/Indev.jpg",
+        "image": "covers/Indev.png",
         "url": "Indev.html"
     },
     {
@@ -44,7 +44,7 @@ const gamesList = [
         "en": "Agar Io Lite",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/agar-io-lite.jpg",
+        "image": "covers/agar-io-lite.png",
         "url": "agar-io-lite.html"
     },
     {
@@ -52,7 +52,7 @@ const gamesList = [
         "en": "Bad Ice Cream 2",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/bad-ice-cream-2.jpg",
+        "image": "covers/bad-ice-cream-2.png",
         "url": "bad-ice-cream-2.html"
     },
     {
@@ -60,7 +60,7 @@ const gamesList = [
         "en": "Bad Ice Cream 3",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/bad-ice-cream-3.jpg",
+        "image": "covers/bad-ice-cream-3.png",
         "url": "bad-ice-cream-3.html"
     },
     {
@@ -68,7 +68,7 @@ const gamesList = [
         "en": "Bad Time Simulator",
         "ar": "",
         "category": "أركيد",
-        "image": "icon.png",
+        "image": "covers/bad_time_simulator.jpg",
         "url": "bad-time-simulator.html"
     },
     {
@@ -84,7 +84,7 @@ const gamesList = [
         "en": "Big Ice Tower Tiny Square",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/big-ice-tower-tiny-square.jpg",
+        "image": "covers/big-ice-tower-tiny-square.png",
         "url": "big-ice-tower-tiny-square.html"
     },
     {
@@ -92,7 +92,7 @@ const gamesList = [
         "en": "Big Neon Tower Tiny Square",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/big-neon-tower-tiny-square.jpg",
+        "image": "covers/big-neon-tower-tiny-square.png",
         "url": "big-neon-tower-tiny-square.html"
     },
     {
@@ -100,7 +100,7 @@ const gamesList = [
         "en": "Big Tower Tiny Square",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/big-tower-tiny-square.jpg",
+        "image": "covers/big-tower-tiny-square.png",
         "url": "big-tower-tiny-square.html"
     },
     {
@@ -108,7 +108,7 @@ const gamesList = [
         "en": "Bit Planes",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/bit-planes.jpg",
+        "image": "covers/bit-planes.png",
         "url": "bit-planes.htm"
     },
     {
@@ -116,7 +116,7 @@ const gamesList = [
         "en": "Blumgi Racers",
         "ar": "سباق",
         "category": "سباقات",
-        "image": "covers/blumgi-racers.jpg",
+        "image": "covers/blumgi-racers.png",
         "url": "blumgi-racers.html"
     },
     {
@@ -124,7 +124,7 @@ const gamesList = [
         "en": "Blumgi Rocket",
         "ar": "",
         "category": "أركيد",
-        "image": "covers/blumgi-rocket.jpg",
+        "image": "covers/blumgi-rocket.png",
         "url": "blumgi-rocket.html"
     },
     {
@@ -196,7 +196,7 @@ const gamesList = [
         "en": "Doodle Jump",
         "ar": "دودل جامب",
         "category": "أركيد",
-        "image": "icon.png",
+        "image": "covers/doodle_jump.jpg",
         "url": "doodle-jump.html"
     },
     {
